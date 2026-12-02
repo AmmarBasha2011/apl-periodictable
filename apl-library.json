@@ -1,0 +1,18 @@
+{
+  "name": "periodictable",
+  "version": "1.0.0",
+  "title": "مكتبة periodictable للغة APL",
+  "description": "الجدول الدوري للعناصر. كلمات عربية للغة APL تلف حزمة periodictable.",
+  "entry": "periodictable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "periodictable"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "periodictable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-periodictable"
+}
